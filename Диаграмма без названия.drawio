@@ -1,0 +1,54 @@
+<mxfile host="Electron">
+  <diagram name="Страница-1" id="jPFgrPr-DMQoVIeu58WG">
+    <mxGraphModel dx="1249" dy="889" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="dO1iHm8eesmB63Qmrgfy-25" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="" vertex="1">
+          <mxGeometry height="600" width="280" x="280" y="200" as="geometry" />
+        </mxCell>
+        <mxCell id="dO1iHm8eesmB63Qmrgfy-1" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="Мебель-норма" vertex="1">
+          <mxGeometry height="80" width="200" x="320" y="220" as="geometry" />
+        </mxCell>
+        <mxCell id="dO1iHm8eesmB63Qmrgfy-2" parent="1" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;" value="Продавец" vertex="1">
+          <mxGeometry height="60" width="30" x="210" y="330" as="geometry" />
+        </mxCell>
+        <mxCell id="dO1iHm8eesmB63Qmrgfy-31" edge="1" parent="1" source="dO1iHm8eesmB63Qmrgfy-3" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="dO1iHm8eesmB63Qmrgfy-9">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="dO1iHm8eesmB63Qmrgfy-3" parent="1" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;" value="Сборщик" vertex="1">
+          <mxGeometry height="60" width="30" x="210" y="570" as="geometry" />
+        </mxCell>
+        <mxCell id="dO1iHm8eesmB63Qmrgfy-32" edge="1" parent="1" source="dO1iHm8eesmB63Qmrgfy-4" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" target="dO1iHm8eesmB63Qmrgfy-10">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="dO1iHm8eesmB63Qmrgfy-4" parent="1" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;" value="Бухгалтер" vertex="1">
+          <mxGeometry height="60" width="30" x="210" y="690" as="geometry" />
+        </mxCell>
+        <mxCell id="dO1iHm8eesmB63Qmrgfy-30" edge="1" parent="1" source="dO1iHm8eesmB63Qmrgfy-5" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" target="dO1iHm8eesmB63Qmrgfy-8">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="dO1iHm8eesmB63Qmrgfy-5" parent="1" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;" value="Директор" vertex="1">
+          <mxGeometry height="60" width="30" x="210" y="450" as="geometry" />
+        </mxCell>
+        <mxCell id="dO1iHm8eesmB63Qmrgfy-7" parent="1" style="ellipse;whiteSpace=wrap;html=1;" value="&lt;ul&gt;&lt;li&gt;Оформление заказа&lt;/li&gt;&lt;li&gt;Просмотр каталога&lt;/li&gt;&lt;li&gt;Расчет стоимости&lt;/li&gt;&lt;/ul&gt;" vertex="1">
+          <mxGeometry height="80" width="200" x="320" y="320" as="geometry" />
+        </mxCell>
+        <mxCell id="dO1iHm8eesmB63Qmrgfy-8" parent="1" style="ellipse;whiteSpace=wrap;html=1;" value="&lt;ul&gt;&lt;li&gt;Просмотр заказов&amp;nbsp;&lt;/li&gt;&lt;li&gt;Просмотр выручки&lt;/li&gt;&lt;li&gt;Управление ценами&lt;/li&gt;&lt;/ul&gt;" vertex="1">
+          <mxGeometry height="80" width="200" x="320" y="440" as="geometry" />
+        </mxCell>
+        <mxCell id="dO1iHm8eesmB63Qmrgfy-9" parent="1" style="ellipse;whiteSpace=wrap;html=1;" value="&lt;ul&gt;&lt;li&gt;Заказы на сборку&lt;/li&gt;&lt;li&gt;Отметка о готовности&lt;/li&gt;&lt;/ul&gt;" vertex="1">
+          <mxGeometry height="80" width="200" x="320" y="560" as="geometry" />
+        </mxCell>
+        <mxCell id="dO1iHm8eesmB63Qmrgfy-10" parent="1" style="ellipse;whiteSpace=wrap;html=1;" value="&lt;ul&gt;&lt;li&gt;Выгрузка для учета&lt;/li&gt;&lt;/ul&gt;" vertex="1">
+          <mxGeometry height="80" width="200" x="320" y="680" as="geometry" />
+        </mxCell>
+        <mxCell id="dO1iHm8eesmB63Qmrgfy-26" edge="1" parent="1" source="dO1iHm8eesmB63Qmrgfy-2" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="dO1iHm8eesmB63Qmrgfy-7">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="280" y="360" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
